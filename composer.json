@@ -1,0 +1,10 @@
+{
+    "name": "jimmywei2038/my-tools",
+    "description": "My first Composer package",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "MyTools\\": "src/"
+        }
+    }
+}
